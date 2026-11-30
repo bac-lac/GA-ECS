@@ -6,7 +6,7 @@ resource "aws_lb_listener" "https" {
   load_balancer_arn   = data.aws_lb.ga_alb.arn
   port                = "443"
   protocol            = "HTTPS"
-  ssl_policy          = "ELBSecurityPolicy-TLS13-1-2-Res-2021-06"
+  ssl_policy          = "ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09"
   certificate_arn     = aws_acm_certificate.baclacgcca.arn
   default_action {
     type = "fixed-response"
